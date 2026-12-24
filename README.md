@@ -14,4 +14,4 @@ I’m looking for a Summer 2027 internship in cybersecurity, networking or IT su
 
 ## Outside the lab
 
-At Target I coordinate 3–8 coworkers when the team lead is away. I’m also studying for CompTIA Security+ and Network+.
+As a Food & Beverage Expert at Target, I stock shelves, rotate products, check freshness and help guests find items. When our team lead is away, I coordinate 3–8 teammates, assign sections and adjust priorities throughout the shift. I’m also studying for CompTIA Security+ and Network+.
